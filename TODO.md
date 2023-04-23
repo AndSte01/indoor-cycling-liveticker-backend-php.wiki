@@ -1,0 +1,2 @@
+- [ ] password protection for adding and deleting competitions
+- [ ] identify competition also by name and date to prevent duplicates (might also require the location to be completely sure)
